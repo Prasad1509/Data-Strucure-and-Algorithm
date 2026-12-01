@@ -4,7 +4,7 @@ front = rear = -1
 
 def enqueue(val):
     global front, rear 
-    if (rear + 1) % size == front:
+    if (rear + 1) % size == front:                                   
         print("Queue is Full")                                            
     elif front == -1:
         front = rear = 0 
