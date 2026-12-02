@@ -1,5 +1,5 @@
 arr=list(map(int,input("Enter the Numbers:").split()))
-n=len(arr)
+n=len(arr)                     
  
 for i in range(n):                   
    
