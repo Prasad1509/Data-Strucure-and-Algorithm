@@ -7,7 +7,7 @@ while low <= high:
     mid = (low + high) // 2
     if list1[mid] == key:
         print("Element found at index:", mid)
-        break
+        break                                          
     elif list1[mid] < key:
         low = mid + 1
     else:
