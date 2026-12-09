@@ -1,6 +1,6 @@
 from collections import deque
 
-queue = deque()
+queue = deque()                    
 
 queue.append(10)
 queue.append(20)
