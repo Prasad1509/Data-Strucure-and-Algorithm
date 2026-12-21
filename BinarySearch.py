@@ -1,7 +1,7 @@
 list1 = sorted(list(map(int, input("Enter numbers: ").split())))
 key = int(input("Enter number to search: "))
 
-low, high = 0, len(list1) - 1
+low, high = 0, len(list1) - 1      
 
 while low <= high:
     mid = (low + high) // 2
